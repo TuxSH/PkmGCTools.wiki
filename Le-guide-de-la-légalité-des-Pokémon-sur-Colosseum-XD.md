@@ -1,5 +1,6 @@
 # Le guide de la légalité des Pokémon sur Colosseum/XD
 
+**Ce document n'est pas terminé.**
 
 ## Introduction
 Ce guide vise à montrer comment créer des Pokémon « légaux » (c'est-à-dire qui auraient très bien pu être obtenus en jouant), ou, **ce qui revient exactement au même**, à vérifier la légalité d'un Pokémon.
@@ -62,14 +63,14 @@ Pour ces Pokémon là, sélectionnez le bouton radio « ダークポケモン（
 Cochez la case si le Pokémon concerné est le Togepi obscur donné dans Pokémon XD.
 Vous pouvez ignorer le reste de cette colonne.
 
-![TID/SID (XD)](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/tid_sid_xd.png)
+![TID/SID (XD)](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/tid_sid_xd.PNG)
 
 Ces Pokémon **ne peuvent pas** être shiny et pour avoir des résultats pertinents il **faut** cocher la case en fin de deuxième colonne, puis, juste au dessus, entrer *votre* TID et *votre* SID. Cela aura pour effet de supprimer les frames menant à un Pokémon shiny, comme cela doit être le cas.
 
 #### Pour Mentali, Noctali, et les Pokémon obscurs de Colosseum
 Sélectionnez le bouton radio « ダークポケモン（コロシアム） » pour ces Pokémon-là.
 
-![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.png)
+![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
 
 Si le Pokémon concerné est Mentali ou Noctali, cochez la case.
 Vous pouvez ignorer le reste de la colonne.
@@ -77,7 +78,7 @@ Vous pouvez ignorer le reste de la colonne.
 Ces Pokémon **peuvent** être shiny.
 Pour les Pokémon obscurs sous Colosseum, il y a toutefois une particularité : après avoir été capturés, ces Pokémon changent de DO et leur caractère shiny peut alors changer.
 
-![TID/SID (Colosseum)](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/tid_sid_colo.png)
+![TID/SID (Colosseum)](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/tid_sid_colo.PNG)
 
 Si vous voulez n'obtenir que des résultats correspondant à des Pokémon définitivement shiny, vous pouvez cocher la case en fin de deuxième colonne, puis, juste au dessus, entrer *votre* TID et *votre* SID.
 
@@ -91,9 +92,12 @@ Evoli **peut** être shiny. Pour avoir des résultats correspandant uniquement �
 
 ### Lancement de la recherche et lecture des résultats
 
-![Barre de recherche](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/search_bar.png)
+![Barre de recherche](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/search_bar.PNG)
 
-De gauche à droite : lancer la recherche, arrêter la recherche, remettre à zéro les champs.
+De gauche à droite : 
+* Lancer la recherche
+* Arrêter la recherche
+* Remettre à zéro les champs.
 
 Une fois la recherche terminée, s'il y a des résultats, ils se présentent de la forme suivante : 
 
