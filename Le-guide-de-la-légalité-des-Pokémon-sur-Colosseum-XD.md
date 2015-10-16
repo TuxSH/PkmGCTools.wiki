@@ -100,6 +100,6 @@ Une fois la recherche terminée, s'il y a des résultats, ils se présentent de 
 ![Résultats](img/results.png)
 
 Il faut et il suffit alors de recopier les données suivantes : 
-* Le PID (encadré en rouge), excepté pour les Pokémon des Poké-Places où tout PID convient (cf. supra)
+* Le PID (encadré en rouge), excepté pour les Pokémon des Poké-Places où tout PID convient (cf. [supra](#Pour-les-Pokémon-des-Poké-Places))
 * Le talent (encadré en vert)
 * Les IVs (encadrés en bleu)
