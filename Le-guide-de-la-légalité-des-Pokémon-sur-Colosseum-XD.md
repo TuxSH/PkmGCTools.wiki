@@ -8,7 +8,7 @@ Comme le titre l'indique, ce guide ne s'applique qu'au Pokémon pouvant être ob
 
 Vous aurez besoin de :
 * PkmGCSaveEditor, mon éditeur de sauvegarde.
-* xdseed. Ce logiciel japonais, téléchargeable [http://www.geocities.jp/ginzaru_xd/tool/xdcheck_v201.zip](ici), prend d'ailleurs en charge aussi bien Colosseum que XD.
+* xdseed. Ce logiciel japonais, téléchargeable [ici](http://www.geocities.jp/ginzaru_xd/tool/xdcheck_v201.zip), prend d'ailleurs en charge aussi bien Colosseum que XD.
 
 ## Les vérifications « de base »
 Vérifiez les choses suivantes :
@@ -29,7 +29,7 @@ Nous allons utilser le logiciel xdseed.
 
 ### Sélection des caractéristiques recherchées
 
-![IVs](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/ivs.png)
+![IVs](ivs.png)
 
 Cette section correspond au critère de recherche des IVs, dans l'ordre conventionnel (PV, Attaque, Défense, Attaque Spéciale, Défense Spéciale, Vitesse). Plus vous serez restrictif, plus la recherche sera rapide, c'est pourquoi je vous recommande de fixer *au moins* deux IVs.
 
