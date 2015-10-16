@@ -29,11 +29,11 @@ Nous allons utilser le logiciel xdseed.
 
 ### Sélection des caractéristiques recherchées
 
-![IVs](ivs.png)
+![IVs](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/ivs.PNG)
 
 Cette section correspond au critère de recherche des IVs, dans l'ordre conventionnel (PV, Attaque, Défense, Attaque Spéciale, Défense Spéciale, Vitesse). Plus vous serez restrictif, plus la recherche sera rapide, c'est pourquoi je vous recommande de fixer *au moins* deux IVs.
 
-![Caractéristiques](img/characteristics.png)
+![Caractéristiques](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/characteristics.PNG)
 
 La valeur par défaut de chacun de ces champs est 指定なし (« peu importe »)
 
@@ -57,19 +57,19 @@ Pour ces Pokémon là, sélectionnez le bouton radio « ダークポケモン（
 
 (Note : j'ai un doute sur la validité des résultats pour le Pikachu du Disque Bonus)
 
-![Pokémon obscurs sur XD](img/xd_shadow.png)
+![Pokémon obscurs sur XD](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/xd_shadow.PNG)
 
 Cochez la case si le Pokémon concerné est le Togepi obscur donné dans Pokémon XD.
 Vous pouvez ignorer le reste de cette colonne.
 
-![TID/SID (XD)](img/tid_sid_xd.png)
+![TID/SID (XD)](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/tid_sid_xd.png)
 
 Ces Pokémon **ne peuvent pas** être shiny et pour avoir des résultats pertinents il **faut** cocher la case en fin de deuxième colonne, puis, juste au dessus, entrer *votre* TID et *votre* SID. Cela aura pour effet de supprimer les frames menant à un Pokémon shiny, comme cela doit être le cas.
 
 #### Pour Mentali, Noctali, et les Pokémon obscurs de Colosseum
 Sélectionnez le bouton radio « ダークポケモン（コロシアム） » pour ces Pokémon-là.
 
-![Pokémon obscurs sur Colosseum](img/colo_shadow.png)
+![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.png)
 
 Si le Pokémon concerné est Mentali ou Noctali, cochez la case.
 Vous pouvez ignorer le reste de la colonne.
@@ -77,7 +77,7 @@ Vous pouvez ignorer le reste de la colonne.
 Ces Pokémon **peuvent** être shiny.
 Pour les Pokémon obscurs sous Colosseum, il y a toutefois une particularité : après avoir été capturés, ces Pokémon changent de DO et leur caractère shiny peut alors changer.
 
-![TID/SID (Colosseum)](img/tid_sid_colo.png)
+![TID/SID (Colosseum)](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/tid_sid_colo.png)
 
 Si vous voulez n'obtenir que des résultats correspondant à des Pokémon définitivement shiny, vous pouvez cocher la case en fin de deuxième colonne, puis, juste au dessus, entrer *votre* TID et *votre* SID.
 
@@ -91,15 +91,15 @@ Evoli **peut** être shiny. Pour avoir des résultats correspandant uniquement �
 
 ### Lancement de la recherche et lecture des résultats
 
-![Barre de recherche](img/search_bar.png)
+![Barre de recherche](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/search_bar.png)
 
 De gauche à droite : lancer la recherche, arrêter la recherche, remettre à zéro les champs.
 
 Une fois la recherche terminée, s'il y a des résultats, ils se présentent de la forme suivante : 
 
-![Résultats](img/results.png)
+![Résultats](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/results.png)
 
 Il faut et il suffit alors de recopier les données suivantes : 
-* Le PID (encadré en rouge), excepté pour les Pokémon des Poké-Places où tout PID convient (cf. [supra](#Pour-les-Pokémon-des-Poké-Places))
+* Le PID (encadré en rouge), excepté pour les Pokémon des Poké-Places où tout PID convient (cf. supra)
 * Le talent (encadré en vert)
 * Les IVs (encadrés en bleu)
