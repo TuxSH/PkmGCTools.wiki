@@ -29,7 +29,7 @@ Nous allons utilser le logiciel xdseed.
 
 ### Sélection des caractéristiques recherchées
 
-![IVs](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/img/ivs.png)
+![IVs](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/ivs.png)
 
 Cette section correspond au critère de recherche des IVs, dans l'ordre conventionnel (PV, Attaque, Défense, Attaque Spéciale, Défense Spéciale, Vitesse). Plus vous serez restrictif, plus la recherche sera rapide, c'est pourquoi je vous recommande de fixer *au moins* deux IVs.
 
