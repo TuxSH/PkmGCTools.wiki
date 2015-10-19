@@ -64,12 +64,19 @@ Vous pouvez ignorer le reste de cette colonne.
 
 Ces Pokémon **ne peuvent pas** être shiny et pour avoir des résultats pertinents il **faut** cocher la case en fin de deuxième colonne, puis, juste au dessus, entrer *votre* TID et *votre* SID. Cela aura pour effet de supprimer les frames menant à un Pokémon shiny, comme cela doit être le cas.
 
-#### Pour Mentali, Noctali, et les Pokémon obscurs de Colosseum
-Sélectionnez le bouton radio « ダークポケモン（コロシアム） » pour ces Pokémon-là.
+#### Pour Mentali, Noctali
+![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
+
+Sélectionnez le bouton radio « ダークポケモン（コロシアム） » **et cochez la case**.
+Vous pouvez ignorer le reste de la colonne. Ces Pokémon **peuvent** être shiny.
+
+L'ID du joueur, ainsi que les caractéristiques respectives de Noctali et de Mentali sont liées. **Une fois que vous connaîtrez le PID d'au moins un des deux Pokémon, téléchargez et exécutez [ce script](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colosseum_starters_legit_checker.py)**.    
+
+#### Pour les Pokémon obscurs de Colosseum
 
 ![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
 
-Si le Pokémon concerné est Mentali ou Noctali, cochez la case.
+Sélectionnez également le bouton radio « ダークポケモン（コロシアム） » **et ne cochez pas la case**.
 Vous pouvez ignorer le reste de la colonne.
 
 ![TID/SID (Colosseum)](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/tid_sid_colo.PNG)
