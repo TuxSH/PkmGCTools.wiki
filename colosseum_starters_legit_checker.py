@@ -33,13 +33,14 @@ def pkmFromIVSeed(seed):
     return "PID: {0}, ".format(hex(PID)) + "Abil. {0}, IVs: {1}/{2}/{3}/{4}/{5}/{6}".format(2 if abil else 1, *IVs)
     
 def genText(seed, c):
+    # Either the frame corresponding to the PID or the TID itself
     ids_seed = apply(GCRNG_R, 7 if c == 2 else 14, seed) if c != 1 else seed
     
     ids = generateU32(ids_seed)
     TID, SID = (ids >> 16), (ids & 0xffff)
     umbr = apply(GCRNG, 4, ids_seed)
     esp = apply(GCRNG, 11, ids_seed)
-    s = """TID/SID: {0}/{1} (seed for TID: {2})
+    s = """TID/SID: {0}/{1} (TID frame: {2})
     Umbreon: {3}
     Espeon: {4}""".format(TID, SID, hex(ids_seed), pkmFromIVSeed(umbr), pkmFromIVSeed(esp))
     return s
