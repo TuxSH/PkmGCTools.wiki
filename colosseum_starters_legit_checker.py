@@ -18,39 +18,52 @@ def findFrame(val):
     return ret
     
 def generateU32(seed, dist=0):
-    f = GCRNG if dist >= 0 else GCRNG_R
-    for i in range(abs(dist)):
-        seed = f(seed)
+    seed = apply(GCRNG if dist >= 0 else GCRNG_R, abs(dist), seed)
     return (seed & 0xffff0000) | (GCRNG(seed) >> 16)
 
 def pkmFromIVSeed(seed):
-    #oldpid = generateU32(seed, -2)
+    #oldpid = generateU32(seed, -2) A value for the PID that is always overwritten, two RNG calls
     
+    # Then two RNG calls for the IVs
     ivs_abil = generateU32(seed)
-    abil = ((GCRNG(GCRNG(seed)) >> 16) & 1) != 0
-    PID = generateU32(seed, 3)
+    abil = ((GCRNG(GCRNG(seed)) >> 16) & 1) != 0 # And one for the Ability (if odd, second Ability if it exists)
+    PID = generateU32(seed, 3) # Depends. For Pokémon where there is no constraint (e.g shininess), 2 calls.
     order_2 = [1,2,0]
     IVs = [((ivs_abil >> 16) >> (5*i)) & 0x1f for i in range(3)] + [(ivs_abil >> (5*order_2[i])) & 0x1f for i in range(3)]
     return "PID: {0}, ".format(hex(PID)) + "Abil. {0}, IVs: {1}/{2}/{3}/{4}/{5}/{6}".format(2 if abil else 1, *IVs)
     
-def genText(seed, c_umbr):
-    ids_seed = apply(GCRNG_R, 7 if c_umbr else 14, seed)
+def genText(seed, c):
+    ids_seed = apply(GCRNG_R, 7 if c == 2 else 14, seed) if c != 1 else seed
     
     ids = generateU32(ids_seed)
     TID, SID = (ids >> 16), (ids & 0xffff)
     umbr = apply(GCRNG, 4, ids_seed)
     esp = apply(GCRNG, 11, ids_seed)
-    s = """TID/SID: {0}/{1}
-    Umbreon: {2}
-    Espeon: {3}""".format(TID, SID, pkmFromIVSeed(umbr), pkmFromIVSeed(esp))
+    s = """TID/SID: {0}/{1} (seed for TID: {2})
+    Umbreon: {3}
+    Espeon: {4}""".format(TID, SID, hex(ids_seed), pkmFromIVSeed(umbr), pkmFromIVSeed(esp))
     return s
     
         
 
 if __name__ == '__main__':
-    c = int(input("0 for Umbreon, anything else for Espeon: "))
-    PID = int(input("Enter the desired PID in hex.: "), 16) & 0xffffffff
-    seeds = findFrame(PID)
+    c = -1
+    while c not in (1,2,3):
+        print("""Please select the value you will provide:
+        \t1. Your TID/SID
+        \t2. Umbreon's PID
+        \t3. Espeon's PID""")
+        try: c = int(input("Your choice: "))
+        except ValueError: continue
+    
+    seeds = []
+    if c == 1:
+        TID = int(input("Desired TID: ")) & 0xffff
+        SID = int(input("Desired SID: ")) & 0xffff
+        seeds = findFrame((TID << 16) | SID)
+    else:
+        PID = int(input("Desired PID (in hex.): "), 16) & 0xffffffff
+        seeds = findFrame(PID)
     print("")
-    print("\n\nOR\n\n".join(genText(seed, c == 0) for seed in seeds))
+    print("\n\nOR\n\n".join(genText(seed, c) for seed in seeds))
     
