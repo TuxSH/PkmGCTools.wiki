@@ -59,8 +59,15 @@ Check the button if your Pokémon is Hordel's Togepi, and ignore the rest.
 
 Since these Pokémon **can't** be shiny, you need to check the button then input your *own* TID/SID in order to have correct results.
 
-#### For Umbreon, Espeon, and Colosseum Shadow Pokémon
-Select the radio button entitled "ダークポケモン（コロシアム）".
+#### For Umbreon/Espeon 
+Select the radio button entitled "ダークポケモン（コロシアム）" **and check the radio button**. You can ignore the rest. These Pokémon **can** be shiny.
+
+![Colosseum Shadow Pokémon](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
+
+The player's ID and these Pokémon depend from one another. **Once you know the PID of either Pokémon, download and run [this script](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colosseum_starters_legit_checker.py)**.
+
+## For Colosseum Shadow Pokémon
+Select the radio button entitled "ダークポケモン（コロシアム）" as well, **and uncheck the radio button**. You can ignore the rest.
 
 ![Colosseum Shadow Pokémon](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
 
