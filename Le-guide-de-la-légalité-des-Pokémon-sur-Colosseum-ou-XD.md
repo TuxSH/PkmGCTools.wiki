@@ -64,7 +64,7 @@ Vous pouvez ignorer le reste de cette colonne.
 
 Ces Pokémon **ne peuvent pas** être shiny et pour avoir des résultats pertinents il **faut** cocher la case en fin de deuxième colonne, puis, juste au dessus, entrer *votre* TID et *votre* SID. Cela aura pour effet de supprimer les frames menant à un Pokémon shiny, comme cela doit être le cas.
 
-#### Pour Mentali, Noctali
+#### Pour Noctali/Mentali
 ![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
 
 Sélectionnez le bouton radio « ダークポケモン（コロシアム） » **et cochez la case**.
