@@ -65,10 +65,10 @@ Vous pouvez ignorer le reste de cette colonne.
 Ces Pokémon **ne peuvent pas** être shiny et pour avoir des résultats pertinents il **faut** cocher la case en fin de deuxième colonne, puis, juste au dessus, entrer *votre* TID et *votre* SID. Cela aura pour effet de supprimer les frames menant à un Pokémon shiny, comme cela doit être le cas.
 
 #### Pour Noctali/Mentali
-![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
-
 Sélectionnez le bouton radio « ダークポケモン（コロシアム） » **et cochez la case**.
 Vous pouvez ignorer le reste de la colonne. Ces Pokémon **peuvent** être shiny.
+
+![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
 
 L'ID du joueur, ainsi que les caractéristiques respectives de Noctali et de Mentali sont liées. **Une fois que vous connaîtrez le PID d'au moins un des deux Pokémon, téléchargez et exécutez [ce script](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colosseum_starters_legit_checker.py)**.    
 
@@ -110,6 +110,8 @@ Il faut et il suffit alors de recopier (ou vérifier) les données suivantes :
 * Le PID (encadré en rouge), excepté pour les Pokémon des Poké-Places où tout PID convient (cf. supra)
 * Le Talent (encadré en vert)
 * Les IVs (encadrés en bleu)
+
+De plus, si votre Pokémon est soit Noctali, soit Mentali, notez son TID et son SID (en utilisant [ce script](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colosseum_starters_legit_checker.py)).
 
 ## Exemple
 Vérifiez qu'il y a au plus un résultat donnant, sur XD, un Togepi Modeste avec Sérénité et des IVs de la forme : 31/[0 à 31]/31/31/31/31, le PID de ce résultat valant A2DDE512.
