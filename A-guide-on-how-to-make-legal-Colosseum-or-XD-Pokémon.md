@@ -60,11 +60,12 @@ Check the button if your Pokémon is Hordel's Togepi, and ignore the rest.
 Since these Pokémon **can't** be shiny, you need to check the button then input your *own* TID/SID in order to have correct results.
 
 #### For Umbreon/Espeon 
-Select the radio button entitled "ダークポケモン（コロシアム）" **and check the radio button**. You can ignore the rest. These Pokémon **can** be shiny.
+Select the radio button entitled "ダークポケモン（コロシアム）" **and *check
+ the radio button**. You can ignore the rest. These Pokémon **can** be shiny.
 
 ![Colosseum Shadow Pokémon](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
 
-The player's ID and these Pokémon depend from one another. **Once you know the PID of either Pokémon, download and run [this script](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colosseum_starters_legit_checker.py)**.
+The player's ID and these Pokémon depend from one another. **Once you know your IDs or the PID of either Pokémon, download and run [this script](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colosseum_starters_legit_checker.py)**.
 
 ## For Colosseum Shadow Pokémon
 Select the radio button entitled "ダークポケモン（コロシアム）" as well, **and uncheck the radio button**. You can ignore the rest.
@@ -103,6 +104,8 @@ It is then necessary and sufficient that you copy (or check) the following field
 * The PID (in red), except for PokéSpot Pokémon (see above)
 * The Ability (in green)
 * The IVs (in blue)
+
+Additionnaly, if your Pokémon is either Umbreon or Espeon, take note of its OT's IDs (using [this script](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colosseum_starters_legit_checker.py)).
 
 ## An example
 Check that there is at most one Modest 31/x/31/31/31/31 Hordel's Togepi with Serenity as its Ability. Its PID is A2DDE512.
