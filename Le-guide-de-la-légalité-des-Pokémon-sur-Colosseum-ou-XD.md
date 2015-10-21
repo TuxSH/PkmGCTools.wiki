@@ -14,7 +14,7 @@ Vérifiez les choses suivantes :
 * La case « rencontre fatidique». 
 	* Cette case doit être cochée pour **tous les Pokémon obtenus sur XD**. 
 	* Elle doit également l'être pour les évenènements (dont le Ho-oh du Mont Bataille).
-* Le lieu de rencontre.
+* Le lieu de rencontre. C'est assez délicat, puis qu’à chaque pièce d'une map est associé un index de lieu différent. Le plus simple est de se baser sur un Pokémon déjà existant. Vous pouvez sinon lire [ce post de Project-Pokémon](http://projectpokemon.org/forums/showthread.php?47514-Colosseum-XD-Pok%E9mon-Legality-Guide&p=209210#post209210). 
 * Le niveau de rencontre.
 * La ball utilisée.
 * Les informations de version.
