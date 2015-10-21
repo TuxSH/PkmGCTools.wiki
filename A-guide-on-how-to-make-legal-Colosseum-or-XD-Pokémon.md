@@ -12,7 +12,7 @@ You will need:
 ## "Basic" verifications
 Check the following fields:
 * "Fateful encounter": it must be set for **all Pokémon caught in XD**, and **all events** (including Ho-oh)
-* The encounter location
+* The encounter location. It's a bit tricky, since there is different indices for each room of a map. It is thus better to copy this field from an existing Pokémon; you can read this post on [Project-Pokémon](http://projectpokemon.org/forums/showthread.php?47514-Colosseum-XD-Pok%E9mon-Legality-Guide&p=209210#post209210) too
 * The encounter level
 * The Pokéball used for this Pokémon
 * The version info
