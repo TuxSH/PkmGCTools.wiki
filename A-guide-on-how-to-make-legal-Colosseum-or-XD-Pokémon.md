@@ -61,7 +61,7 @@ Since these Pokémon **can't** be shiny, you need to check the button then input
 
 #### For Umbreon/Espeon 
 Select the radio button entitled "ダークポケモン（コロシアム）" **and *check
- the radio button**. You can ignore the rest. These Pokémon **can** be shiny.
+ the radio button**. You can ignore the rest. These Pokémon **CANNOT** be shiny.
 
 ![Colosseum Shadow Pokémon](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
 
