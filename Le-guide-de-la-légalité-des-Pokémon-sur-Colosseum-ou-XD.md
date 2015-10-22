@@ -66,7 +66,7 @@ Ces Pokémon **ne peuvent pas** être shiny et pour avoir des résultats pertine
 
 #### Pour Noctali/Mentali
 Sélectionnez le bouton radio « ダークポケモン（コロシアム） » **et cochez la case**.
-Vous pouvez ignorer le reste de la colonne. Ces Pokémon **peuvent** être shiny.
+Vous pouvez ignorer le reste de la colonne. Ces Pokémon **NE PEUVENT PAS** être shiny.
 
 ![Pokémon obscurs sur Colosseum](https://raw.githubusercontent.com/wiki/TuxSH/PkmGCTools/colo_shadow.PNG)
 
